@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this version of the dataset when using its classifications."
+type: dataset
+title: "Supplement S1: Cell-level evidence register and guarantee passports for Quantum Programming Languages: A Comparative Survey of Guarantees for Reuse"
+version: "1.4"
+date-released: 2026-12-08
+authors:
+  - family-names: Faro
+    given-names: Simone
+    orcid: "https://orcid.org/0000-0001-5937-5796"
+  - family-names: Marino
+    given-names: Francesco Pio
+    orcid: "https://orcid.org/0000-0003-4722-9542"
+  - family-names: Messina
+    given-names: Gabriele
+    orcid: "https://orcid.org/0009-0004-9926-3691"
+license: CC-BY-4.0
+url: "https://github.com/GabrieleMessina/quantum-programming-languages-survey-data/releases/tag/v1.4"
+repository: "https://github.com/GabrieleMessina/quantum-programming-languages-survey-data"

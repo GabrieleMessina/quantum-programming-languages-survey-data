@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Simone Faro, Francesco Pio Marino and Gabriele Messina.
+
+The authors license their original annotations, classifications, explanatory
+text and dataset compilation in Supplement S1 under CC BY 4.0. You may
+share and adapt that material under the terms of the license. Credit the
+authors, identify the release, link to the license and indicate changes.
+
+License and legal code
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party publications, software, and documentation referenced or quoted
+in the records retain their respective rights and licenses.
+

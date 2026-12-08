@@ -1,0 +1,137 @@
+{
+  "name": "Supplement S1: cell-level evidence register and guarantee passports",
+  "version": "1.4",
+  "date": "2026-12-08",
+  "license": "CC-BY-4.0",
+  "deposit_status_at_build": "GitHub release v1.4",
+  "counts": {
+    "+": 182,
+    "X": 32,
+    "?": 18
+  },
+  "cells": 232,
+  "families": 29,
+  "cell_source_associations": 291,
+  "unique_cell_sources": 157,
+  "bibliographic_entries": 209,
+  "locator_origins": {
+    "recorded_pinpoint": 104,
+    "recovered_historical_locator": 163,
+    "revision_pinpoint": 24
+  },
+  "prior_author_confirmation_date": "2026-12-07",
+  "prior_author_confirmation_scope": "Preceding register; subsequent changes are identified in the revision fields.",
+  "independent_recoding": false,
+  "empirical_quantum_verification": false,
+  "input_package": {
+    "name": "Quantum_Programming_Languages__A_Comparative_Survey (1).zip",
+    "sha256": "ee8f77423b457c76256b230638a7ad2f98bf080efc8f9bc6cdb75bdc111e41c9",
+    "main_tex_sha256": "8466215e66f0b685f01a3d5ab4751750bdf6d113a0bdeae3c314362058c20cf0"
+  },
+  "historical_archive_as_reported_in_v1.3": {
+    "name": "matrix-M3.26.json",
+    "version": "M3.26",
+    "date": "2026-11-19",
+    "sha256": "3a582a53eae9c23dcfdc3fa631638741a135eb4277011714cb412ea37a284899"
+  },
+  "revised_manuscript_sha256": "2a411ae168e087d62ab6dd08ff0bc88de127d61ad5fb8a4b9a5cd68b819d9006",
+  "revised_pdf_sha256": "5903c1651d9f396169afad11ae4bbc1fe5018e6565cca8fd65032c0f15b9b4df",
+  "files": [
+    {
+      "name": "cell_sources.csv",
+      "sha256": "5178f56f6de42dbf61cb13690331cd96cd4c619d121fe553313fdcc14920f5cc",
+      "bytes": 208058
+    },
+    {
+      "name": "CITATION.cff",
+      "sha256": "e9dc209c8df9770dcd168deb0e8e07335677a8a4a1fccd01b36dec686d8f82da",
+      "bytes": 843
+    },
+    {
+      "name": "criteria.csv",
+      "sha256": "e59db5ae94d74dcee0346464c8981f46aa87fc9ac2bb16fa1bbb5ec1e6287459",
+      "bytes": 1539
+    },
+    {
+      "name": "data_dictionary.csv",
+      "sha256": "c96f0b9d255dcf0e791e5041a6ec40005c9829cd497501a1fe941cbffe7f933d",
+      "bytes": 14260
+    },
+    {
+      "name": "evidence_register.csv",
+      "sha256": "2a3f66c609bf45e52ee04fb8b390834890e417dd3991811b566caddab4fa2fc4",
+      "bytes": 550123
+    },
+    {
+      "name": "family_records.csv",
+      "sha256": "902119be45c81ade3602bb54d1d7d87218cb30a3015623a5ee741a2a93df798f",
+      "bytes": 21736
+    },
+    {
+      "name": "guarantee_passports.csv",
+      "sha256": "513f944a751fed42fda99472d577f7f9e36a805df2a3c97ad85a34b4ac73c28d",
+      "bytes": 52213
+    },
+    {
+      "name": "historical_locators.csv",
+      "sha256": "659c30de7d56506bac88052542c298866484b64cb4618658cc07feeef400bb2a",
+      "bytes": 134190
+    },
+    {
+      "name": "LICENSE.txt",
+      "sha256": "950cf8114f70f3caf47f6cf4c3b5b292d20729908996c27562c6e91adada4ac1",
+      "bytes": 690
+    },
+    {
+      "name": "README.txt",
+      "sha256": "5b1defeb47745068fc8010542daab881a7e0043982adb3c8da5cd409a6886b1b",
+      "bytes": 6727
+    },
+    {
+      "name": "source_catalog.csv",
+      "sha256": "012a6f23eb2be5fe6a146f599960c1f23929b276dec0b4a3a32eae9d39b09cbe",
+      "bytes": 113941
+    },
+    {
+      "name": "validate.py",
+      "sha256": "48a1578f78a865bda40977adc881dc79f5f31fdb16704a2cc1d126233edeeebd",
+      "bytes": 9025
+    },
+    {
+      "name": "worked_passports.csv",
+      "sha256": "40a1ee55cb806f95bcfb1b72949a157126d52fe21cfde29217518cdfbf7bf8b2",
+      "bytes": 5010
+    }
+  ],
+  "representative_passports": 29,
+  "worked_passports": 2,
+  "fields_per_passport": 8,
+  "csv_files": 9,
+  "passport_coverage": {
+    "unique_claim_records": 29,
+    "families": 29,
+    "matrix_cells_linked_by_selected_claims": 37,
+    "source_records_linked_by_selected_claims": 41,
+    "worked_records_are_subset": true,
+    "exhaustive_claim_extraction": false,
+    "selection": "One representative scoped positive witness per family; retain the two worked examples and prioritise reuse-related claims where sufficiently delimited."
+  },
+  "worked_passport_origin": {
+    "section": "4.4",
+    "table": "6",
+    "page": 11
+  },
+  "release_changes": {
+    "F26-ENT": {
+      "previous": "+",
+      "current": "?",
+      "reason": "The published gate-pair rule inspects controls and does not establish separation for arbitrary intervening target operations."
+    },
+    "new_qualification_links": [
+      "F25-VER/r077",
+      "F25-VER/r078"
+    ],
+    "previous_version": "1.3"
+  },
+  "release_url": "https://github.com/GabrieleMessina/quantum-programming-languages-survey-data/releases/tag/v1.4"
+}
